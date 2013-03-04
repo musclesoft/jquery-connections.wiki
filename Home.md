@@ -7,3 +7,7 @@
 ## Tested in
 * Firefox 21
 * Internet Explorer 10
+
+## See also
+
+[jsPlumb](http://jsplumbtoolkit.com/) - an elaborate framework for more complex connections 
