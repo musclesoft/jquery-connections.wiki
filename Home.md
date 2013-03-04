@@ -8,6 +8,7 @@
 * 0.0.2
   * Firefox 21
   * Internet Explorer 10
+  * Internet Explorer 8 **FAILED**
   * Chromium 24 (small glitch with `border-radius: 100%`)
 
 ## See also
