@@ -1,0 +1,16 @@
+h2. Demos
+* "Introduction":http://musclesoft.github.com/jquery-connections/
+** individual styling, containers, interval update
+* "Complex/experimental":http://musclesoft.github.com/jquery-connections/demo/labels.html
+** draggable, labels, hover styles, continuous round robin update
+
+h2. Tested in
+
+| Chromium 24          |0.0.2 (small glitch with `border-radius: 100%`) |
+| Firefox 21           |0.0.2|
+| Internet Explorer 10 |0.0.2|
+| Internet Explorer 8  |0.1.0 (some limitations) |
+
+h2. See also
+
+"jsPlumb":http://jsplumbtoolkit.com/ - an elaborate framework for more complex connections 
