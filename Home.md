@@ -5,10 +5,11 @@
   * draggable, labels, hover styles, continuous round robin update
 
 ## Tested in
+* 0.1.0
+  * Internet Explorer 8 (some limitations)
 * 0.0.2
   * Firefox 21
   * Internet Explorer 10
-  * Internet Explorer 8 **FAILED**
   * Chromium 24 (small glitch with `border-radius: 100%`)
 
 ## See also
