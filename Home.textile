@@ -1,17 +1,20 @@
 h2. Demos
 
-| "<img width='120' src='http://free.pagepeeker.com/v2/thumbs.php?size=l&url=http://musclesoft.github.com/jquery-connections/' />":http://musclesoft.github.com/jquery-connections/
- | *Introduction*
-    individual styling, floating, containers, interval update
- |
-| "<img width='120' src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://jsfiddle.net/FP7Zy/embedded/result/' />":http://jsfiddle.net/FP7Zy/
- | *Minimal*
-    A JSFiddle demonstrating a single connection between two table cells
- |
-| "<img width='120' src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://musclesoft.github.com/jquery-connections/demo/labels.html' />":http://musclesoft.github.com/jquery-connections/demo/labels.html
- | *Complex/experimental*
-    draggable, labels, hover styles, continuous round robin update
- |
+| "<img width='120' align='left' alt='Preview'
+  src='http://free.pagepeeker.com/v2/thumbs.php?size=l&url=http://musclesoft.github.com/jquery-connections/' />":http://musclesoft.github.com/jquery-connections/
+  | *Introduction*
+     individual styling, floating, containers, interval update
+  |
+| "<img width='120' align='left' alt='Preview'
+  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://jsfiddle.net/FP7Zy/embedded/result/' />":http://jsfiddle.net/FP7Zy/
+  | *Minimal*
+     JSFiddle demonstrating a single connection between two table cells
+  |
+| "<img width='120' align='left' alt='Preview'
+  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://musclesoft.github.com/jquery-connections/demo/labels.html' />":http://musclesoft.github.com/jquery-connections/demo/labels.html
+  | *Complex/experimental*
+     draggable, labels, hover styles, continuous round robin update
+  |
 
 h2. Tested in
 
