@@ -15,7 +15,7 @@ h2. Demos
 
 h2. Tested in
 
-| Chromium 24          |0.0.2 (small glitch with `border-radius: 100%`) |
+| Chromium 24          |0.0.2 (small glitch with <code>border-radius: 100%</code>) |
 | Firefox 21           |0.2.0|
 | Internet Explorer 10 |0.2.0|
 | Internet Explorer 8  |0.1.0 (some limitations) |
