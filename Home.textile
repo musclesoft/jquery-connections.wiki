@@ -21,13 +21,11 @@ h2. Demos
 
 h2. Tested in
 
-| Chromium 24          |0.0.2 (small glitch with <code>border-radius: 100%</code>) |
-| Firefox 21           |0.4.0|
-| Internet Explorer 10 |0.4.0|
-| Internet Explorer 8  |0.1.0 (some limitations) |
-| Safari 6 (mobile)    |0.3.0 (<code>border-radius: 100%</code> glitch) |
-
-"Test pattern":http://musclesoft.github.com/jquery-connections/demo/testmatrix.html
+| Chromium 24          |0.0.2| (small glitch with <code>border-radius: 100%</code>) |
+| Firefox 21           |0.4.0|  |
+| Internet Explorer 10 |0.4.0|  |
+| Internet Explorer 8  |0.1.0| (some limitations) |
+| Safari 6 (mobile)    |0.3.0| (<code>border-radius: 100%</code> glitch) |
 
 h2. See also
 
