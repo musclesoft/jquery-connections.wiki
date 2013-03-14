@@ -1,3 +1,5 @@
+h1. jQuery Connections
+
 h2. Demos
 
 | "<img width='120' align='left' alt='Preview'
