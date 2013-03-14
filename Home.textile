@@ -1,11 +1,10 @@
 h2. Demos
 
 | "<img width='120' align='left' alt='Preview'
-  src='http://free.pagepeeker.com/v2/thumbs.php?size=l&url=http://musclesoft.github.com/jquery-connections/' />":http://musclesoft.github.com/jquery-connections/
+  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://musclesoft.github.com/jquery-connections' />":http://musclesoft.github.com/jquery-connections/
   | *Introduction*
      individual styling, floating, containers, interval update
-  |
-| "<img width='120' align='left' alt='Preview'
+  | "<img width='120' align='left' alt='Preview'
   src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://jsfiddle.net/FP7Zy/embedded/result/' />":http://jsfiddle.net/FP7Zy/1/
   | *Minimal*
      JSFiddle demonstrating a single connection between two table cells
@@ -14,13 +13,17 @@ h2. Demos
   src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://musclesoft.github.com/jquery-connections/demo/labels.html' />":http://musclesoft.github.com/jquery-connections/demo/labels.html
   | *Complex/experimental*
      draggable, labels, hover styles, continuous round robin update
+  | "<img width='120' align='left' alt='Preview'
+  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://musclesoft.github.com/jquery-connections/demo/testmatrix.html?' />":http://musclesoft.github.com/jquery-connections/demo/testmatrix.html
+  | *Testing*
+     Our integration test card. Will it work in your browser?
   |
 
 h2. Tested in
 
 | Chromium 24          |0.0.2 (small glitch with <code>border-radius: 100%</code>) |
-| Firefox 21           |0.3.0|
-| Internet Explorer 10 |0.3.0|
+| Firefox 21           |0.4.0|
+| Internet Explorer 10 |0.4.0|
 | Internet Explorer 8  |0.1.0 (some limitations) |
 | Safari 6 (mobile)    |0.3.0 (<code>border-radius: 100%</code> glitch) |
 
