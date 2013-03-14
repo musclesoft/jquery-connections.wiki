@@ -1,1 +1,2 @@
-[[_TOC_]]
+### Q & A
+* [[Line Drawing Strategies]]
