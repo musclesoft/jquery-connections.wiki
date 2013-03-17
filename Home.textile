@@ -27,9 +27,9 @@ h2. Usage
 <!-- Include jQuery and the Connections plugin -->
 <script src="http://code.jquery.com/jquery-latest.min.js"></script>
 <script src="jquery.connections.js"></script>
+<!-- Connect your elements like in this example -->
 <script>
   jQuery(document).ready(function() {
-    // Connect some elements (example)
     jQuery('#parent').connections({ to: '.child' });
   });
 </script>
