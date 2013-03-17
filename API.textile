@@ -31,10 +31,24 @@ $('.example').connections({
 });
 ```
  |
-|_. from | | this |
-|_. tag | | 'connection' |
-|_. to | | this |
-|_. within | | ':root' |
+|_. from | A jQuery selector.
+Connect each matching element with each <code>to</code> element. | The collection itself
+ |
+|_. tag | The tag name for created DOM elements.
+Please note that this is a non-standard HTML element by default. | 
+```javascript
+'connection'
+```
+ |
+|_. to | A jQuery selector.
+Connect each <code>from</code> element with each matching element. | The collection itself
+ |
+|_. within | A jQuery selector.
+Created elements are appended to the matchig element. | 
+```javascript
+':root'
+```
+ |
 
 h2. Remove Method
 
