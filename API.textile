@@ -13,7 +13,7 @@ The elements are appended to the specified <code>within</code> container.
  | 
 ```javascript
 $('.example').connections({
-  'class': 'relation parent-child'
+  'class': 'relation sibling'
 });
 ```
  |
