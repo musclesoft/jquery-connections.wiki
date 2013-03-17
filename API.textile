@@ -33,24 +33,48 @@ $('.example').connections({
  |
 |_. from | A jQuery selector.
 Connect each matching element with each <code>to</code> element. | The collection itself
+ | 
+```javascript
+$('.example').connections({
+  from: '#center'
+});
+```
  |
 |_. tag | The tag name for created DOM elements.
 Please note that this is a non-standard HTML element by default. | 
 ```javascript
 'connection'
 ```
+ | 
+```javascript
+$('.example').connections({
+  tag: 'div'
+});
+```
  |
 |_. to | A jQuery selector.
 Connect each <code>from</code> element with each matching element. | The collection itself
+ | 
+```javascript
+$('#center').connections({
+  to: '.example'
+});
+```
  |
 |_. within | A jQuery selector.
-Created elements are appended to the matchig element. | 
+Created elements are appended to the matching element. | 
 ```javascript
 ':root'
 ```
+ | 
+```javascript
+$('.example').connections({
+  within: '#connections-layer'
+});
+```
  |
 
-h2. Remove Method
+h2. Removing
 
 The <code>remove</code> method removes the given connections from the DOM.
 This method can either be applied to the created connection elements or the connected elements.
@@ -58,6 +82,13 @@ This method can either be applied to the created connection elements or the conn
 ```javascript
 $('.disabled').connections('remove');
 ```
+ | 
+```javascript
+$('.example').connections({
+  'class': 'relation parent-child'
+});
+```
+ |
 
 h2. Updating
 
