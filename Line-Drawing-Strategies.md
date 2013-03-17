@@ -5,7 +5,7 @@
 
 This order will ensure control points (zero-sized elements, in this case connected to two elements) can be instructed to always result in straight lines, without depending on the elements' relative positions.
 
-It will also make *Down, Right* the default bending, given the 2nd element is positioned down and right (and connecting in DOM order.)
+It will also make *Down, Right* the default bending, given the 2nd element is positioned down and right (and connecting in DOM order).
 A common example is a list header control point connected to the list's items.
 
 ## Endpoints
