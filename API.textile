@@ -2,7 +2,7 @@ h1. The API
 
 h2. Creating Connections
 
-Creating connections will create a DOM element for each pair of matching endpoints (<code>from</code> and <code>to</code>).
+Creating connections will create a DOM element for each pair of matching endpoints (each <code>from</code> is connected with every <code>to</code>).
 The elements are appended to the specified <code>within</code> container.
 
 ```javascript
