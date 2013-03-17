@@ -82,13 +82,6 @@ This method can either be applied to the created connection elements or the conn
 ```javascript
 $('.disabled').connections('remove');
 ```
- | 
-```javascript
-$('.example').connections({
-  'class': 'relation parent-child'
-});
-```
- |
 
 h2. Updating
 
