@@ -38,11 +38,11 @@ See [[the API|API]] for a complete list of methods and options.
 
 h2. Tested in
 
-| Chromium 26          |0.4.0| (small glitch with <code>border-radius: 100%</code>) |
+| Chromium 26          |0.4.0| (small "WebKit bug":http://jsfiddle.net/ubaKY/ with <code>border-radius: 100%</code>) |
 | Firefox 21           |0.4.0|  |
 | Internet Explorer 10 |0.4.0|  |
 | Internet Explorer 8  |0.1.0| (some limitations) |
-| Safari 6 (mobile)    |0.3.0| (<code>border-radius: 100%</code> glitch) |
+| Safari 6 (mobile)    |0.3.0| ("WebKit bug":http://jsfiddle.net/ubaKY/) |
 
 h2. See also
 
