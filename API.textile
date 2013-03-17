@@ -1,0 +1,55 @@
+h1. The API
+
+h2. Creating Connections
+
+Creating connections will create a DOM element for each pair of matching endpoints (<code>from</code> and <code>to</code>).
+The elements are appended to the specified <code>within</code> container.
+
+|_. Option |_. Value |_. Default |_. Example |
+|_. class | Class name(s) given to each created element | 
+```javascript
+'connection'
+```
+ | 
+```javascript
+$('.example').connections({
+  'class': 'relation parent-child'
+});
+```
+ |
+|_. css | CSS properties applied to each created element | 
+```javascript
+{}
+```
+ | 
+```javascript
+$('.example').connections({
+  css: {
+    border: '3px dotted blue',
+    borderRadius: 7
+  }
+});
+```
+ |
+|_. from | | this |
+|_. tag | | 'connection' |
+|_. to | | this |
+|_. within | | ':root' |
+
+h2. Remove Method
+
+The <code>remove</code> method removes the given connections from the DOM.
+This method can either be applied to the created connection elements or the connected elements.
+
+```javascript
+$('.disabled').connections('remove');
+```
+
+h2. Updating
+
+The <code>update</code> method re-calculates the given connections' position.
+This method can either be applied to the created connection elements or the connected elements.
+
+```javascript
+$('.moving-part').connections('update');
+```
