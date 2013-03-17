@@ -5,6 +5,20 @@ h2. Creating Connections
 Creating connections will create a DOM element for each pair of matching endpoints (<code>from</code> and <code>to</code>).
 The elements are appended to the specified <code>within</code> container.
 
+```javascript
+// connect every div with every other div
+$('div').connections();
+
+// connect the two elements with IDs 'source' and 'destination'
+$('#source, #destination').connections();
+
+// connect the element with ID 'parent' to each div of class 'child'
+$().connections({ from: '#parent', to: 'div.child' });
+
+// connect the element with ID 'parent' to each div of class 'child', then count the divs
+$('div.child').connections({ from: '#parent' }).length;
+```
+
 |_. Option |_. Value |_. Default |_. Example |
 |_. class | Class name(s) given to each created element | 
 ```javascript
@@ -80,6 +94,7 @@ The <code>remove</code> method removes the given connections from the DOM.
 This method can either be applied to the created connection elements or the connected elements.
 
 ```javascript
+// remove all connections from every element with class 'disabled'
 $('.disabled').connections('remove');
 ```
 
@@ -89,5 +104,6 @@ The <code>update</code> method re-calculates the given connections' position.
 This method can either be applied to the created connection elements or the connected elements.
 
 ```javascript
+// update all connections meeting elements with class 'moving-part'
 $('.moving-part').connections('update');
 ```
