@@ -21,6 +21,21 @@ h2. Demos
      Our integration test card. Will it work in your browser?
   |
 
+h2. Usage
+
+```html
+<!-- Include jQuery and the Connections plugin -->
+<script src="http://code.jquery.com/jquery-latest.min.js"></script>
+<script src="jquery.connections.js"></script>
+<script>
+  jQuery(document).ready(function() {
+    // Connect some elements (example)
+    jQuery('#parent').connections({ to: '.child' });
+  });
+</script>
+```
+See [[the API|API]] for a complete list of methods and options.
+
 h2. Tested in
 
 | Chromium 26          |0.4.0| (small glitch with <code>border-radius: 100%</code>) |
