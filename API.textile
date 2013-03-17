@@ -15,7 +15,7 @@ $('#source, #destination').connections();
 // connect the element with ID 'parent' to each div of class 'child'
 $().connections({ from: '#parent', to: 'div.child' });
 
-// connect the element with ID 'parent' to each div of class 'child', then count the divs
+// connect the element with ID 'parent' to each div of class 'child'; count the divs
 $('div.child').connections({ from: '#parent' }).length;
 ```
 
