@@ -31,7 +31,7 @@ $('.example').connections({
 });
 ```
  |
-|_. css | CSS properties applied to each created element | 
+|_. css | Inline CSS properties applied to each created element | 
 ```javascript
 {}
 ```
@@ -40,7 +40,7 @@ $('.example').connections({
 $('.example').connections({
   css: {
     border: '3px dotted blue',
-    borderRadius: 7
+    opacity: 0.5
   }
 });
 ```
