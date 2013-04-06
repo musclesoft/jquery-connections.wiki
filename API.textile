@@ -20,6 +20,22 @@ $('div.child').connections({ from: '#parent' }).length;
 ```
 
 |_. Option |_. Value |_. Default |_. Example |
+|_. borderClasses | Class names toggled for the created element's actually visible borders | 
+```javascript
+{}
+```
+ | 
+```javascript
+$('.example').connections({
+  borderClasses: {
+    top: 'border-top',
+    right: 'border-right',
+    bottom: 'border-bottom',
+    left: 'border-left'
+  }
+});
+```
+ |
 |_. class | Class name(s) given to each created element | 
 ```javascript
 'connection'
