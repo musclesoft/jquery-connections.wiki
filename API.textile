@@ -20,7 +20,7 @@ $('div.child').connections({ from: '#parent' }).length;
 ```
 
 |_. Option |_. Value |_. Default |_. Example |
-|_. borderClasses | Class names toggled for the created element's actually visible borders | 
+|_. borderClasses | Class names toggled for a created element's actually visible borders | 
 ```javascript
 {}
 ```
