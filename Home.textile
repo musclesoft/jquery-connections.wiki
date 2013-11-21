@@ -39,11 +39,11 @@ See [[the API|API]] for a complete list of methods and options.
 h2. Tested in
 
 |_. Browser            |_. Plugin |_. Notes |
-| Chrome 27 Beta       |1.0.0| (small "WebKit bug":http://jsfiddle.net/ubaKY/ with <code>border-radius: 100%</code>) |
-| Firefox 23 Alpha     |1.0.0|  |
+| Chrome 31            |1.0.0|  |
+| Firefox 25           |1.0.0|  |
 | Internet Explorer 10 |1.0.0|  |
 | Internet Explorer 8  |1.0.0| (some limitations) |
-| Safari 6 (mobile)    |1.0.0| ("WebKit bug":http://jsfiddle.net/ubaKY/1/) |
+| Safari 6 (mobile)    |1.0.0| (small "WebKit bug":http://jsfiddle.net/ubaKY/ with <code>border-radius: 100%</code>) |
 
 h2. See also
 
