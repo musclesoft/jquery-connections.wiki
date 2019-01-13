@@ -25,7 +25,7 @@ h2. Usage
 
 ```html
 <!-- Include jQuery and the Connections plugin -->
-<script src="http://code.jquery.com/jquery-latest.min.js"></script>
+<script src="https://code.jquery.com/jquery-latest.min.js"></script>
 <script src="jquery.connections.js"></script>
 <!-- Connect your elements like in this example -->
 <script>
@@ -47,4 +47,4 @@ h2. Tested in
 
 h2. See also
 
-"jsPlumb":http://jsplumbtoolkit.com/ - an elaborate framework for more complex connections 
+"jsPlumb":https://jsplumbtoolkit.com/ - an elaborate framework for more complex connections 
