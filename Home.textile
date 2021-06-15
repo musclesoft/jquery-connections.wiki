@@ -7,7 +7,7 @@ h2. Demos
   | *Introduction*
      Individual styling, floating, containers, interval update
   | "<img width='120' align='left' alt='Preview'
-  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://jsfiddle.net/FP7Zy/embedded/result/' />":http://jsfiddle.net/FP7Zy/1/
+  src='http://free.pagepeeker.com/v2/thumbs.php?size=x&url=http://jsfiddle.net/og5tv2Lh/embedded/result/' />":http://jsfiddle.net/og5tv2Lh/
   | *Minimal*
      JSFiddle demonstrating a single connection between two table cells
   |
